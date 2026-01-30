@@ -1,0 +1,53 @@
+.wrap {
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.titleRow {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.count {
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.turn {
+  font-size: 12px;
+  font-weight: 700;
+  opacity: 0.9;
+}
+
+.hand {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 8px 4px 16px 4px;
+  scroll-snap-type: x mandatory;
+}
+
+.cardSlot {
+  scroll-snap-align: start;
+  flex: 0 0 auto;
+}
+
+@media (max-width: 520px) {
+  .hand {
+    gap: 8px;
+  }
+}
+

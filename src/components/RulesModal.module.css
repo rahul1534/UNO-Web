@@ -1,0 +1,158 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  z-index: 200;
+  overflow-y: auto;
+}
+
+.modal {
+  width: min(720px, 100%);
+  max-height: 90vh;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.title {
+  margin: 0;
+  font-weight: 950;
+  letter-spacing: -0.02em;
+}
+
+.close {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  color: var(--text);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0.7;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+}
+
+.close:hover {
+  opacity: 1;
+  background: var(--pill);
+}
+
+.content {
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+.sectionTitle {
+  margin: 0 0 12px 0;
+  font-weight: 900;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+}
+
+.section p {
+  margin: 0 0 12px 0;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.section p:last-child {
+  margin-bottom: 0;
+}
+
+.warning {
+  background: rgba(255, 210, 58, 0.15);
+  border-left: 4px solid #ffd23a;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-top: 12px !important;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.cardExample {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+}
+
+.cardLabel {
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  opacity: 0.85;
+}
+
+.list {
+  margin: 0;
+  padding-left: 24px;
+  line-height: 1.8;
+}
+
+.list li {
+  margin-bottom: 8px;
+  opacity: 0.9;
+}
+
+.list li:last-child {
+  margin-bottom: 0;
+}
+
+.footer {
+  padding: 20px 24px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.button {
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: 900;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: linear-gradient(180deg, #2f7dff, #103aa8);
+  color: #fff;
+  cursor: pointer;
+}
+
+@media (max-width: 520px) {
+  .backdrop {
+    padding: 10px;
+  }
+  .content {
+    padding: 16px;
+  }
+  .cardGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

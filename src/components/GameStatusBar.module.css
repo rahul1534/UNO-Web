@@ -1,0 +1,129 @@
+.bar {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  padding: 12px 12px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.left {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.center {
+  font-size: 13px;
+  opacity: 0.9;
+  text-align: center;
+}
+
+.right {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  align-items: center;
+}
+
+.iconBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--pill);
+  color: var(--text);
+  font-size: 16px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  padding: 0;
+}
+
+.iconBtn:hover {
+  background: var(--input);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px;
+  padding: 8px 10px;
+  background: var(--pill);
+  border: 1px solid var(--border);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  display: inline-block;
+}
+
+.colorLabel {
+  text-transform: capitalize;
+}
+
+.dir {
+  font-size: 14px;
+}
+
+.uno {
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-weight: 900;
+  background: linear-gradient(180deg, #ff3b3b, #b01212);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.uno:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.unoUrgent {
+  animation: unoPulse 1.2s ease-in-out infinite;
+  box-shadow: 0 0 0 3px rgba(255, 59, 59, 0.4);
+}
+
+@keyframes unoPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 3px rgba(255, 59, 59, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(255, 59, 59, 0.2), 0 0 20px rgba(255, 59, 59, 0.3);
+  }
+}
+
+.c_red {
+  background: #f83a3a;
+}
+.c_yellow {
+  background: #ffd23a;
+}
+.c_green {
+  background: #2fe16b;
+}
+.c_blue {
+  background: #2f7dff;
+}
+
+@media (max-width: 520px) {
+  .bar {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+  .center {
+    text-align: left;
+  }
+  .right {
+    justify-content: flex-start;
+  }
+}
+

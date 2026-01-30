@@ -1,0 +1,62 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  z-index: 50;
+}
+
+.modal {
+  width: min(520px, 100%);
+  border-radius: 16px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
+  padding: 16px;
+}
+
+.title {
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.pick {
+  border-radius: 14px;
+  padding: 16px;
+  font-weight: 900;
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  cursor: pointer;
+}
+
+.hint {
+  margin-top: 12px;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.c_red {
+  background: linear-gradient(180deg, #f83a3a, #b01212);
+  color: #fff;
+}
+.c_yellow {
+  background: linear-gradient(180deg, #ffd23a, #c49200);
+  color: #141414;
+}
+.c_green {
+  background: linear-gradient(180deg, #2fe16b, #0e8f3a);
+  color: #fff;
+}
+.c_blue {
+  background: linear-gradient(180deg, #2f7dff, #103aa8);
+  color: #fff;
+}
+

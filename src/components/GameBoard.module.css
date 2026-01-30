@@ -1,0 +1,155 @@
+.page {
+  min-height: 100vh;
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+.table {
+  width: 100%;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  padding: 14px;
+  display: grid;
+  gap: 14px;
+}
+
+.opponents {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.opp {
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--pill);
+  min-width: 160px;
+}
+
+.oppName {
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.oppMeta {
+  margin-left: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  opacity: 0.7;
+}
+
+.center {
+  display: grid;
+  gap: 12px;
+  justify-items: center;
+}
+
+.piles {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.pile {
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  background: var(--pill);
+  padding: 12px;
+  min-width: 160px;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+}
+
+.pileLabel {
+  font-size: 12px;
+  font-weight: 900;
+  opacity: 0.8;
+}
+
+.pileCount {
+  font-size: 12px;
+  font-weight: 900;
+  opacity: 0.85;
+}
+
+.empty {
+  width: 76px;
+  height: 112px;
+  border-radius: 14px;
+  border: 2px dashed rgba(255, 255, 255, 0.18);
+  display: grid;
+  place-items: center;
+  opacity: 0.55;
+}
+
+.drawChoice {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.choiceBtn {
+  border-radius: 14px;
+  padding: 10px 14px;
+  font-weight: 950;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: linear-gradient(180deg, #2fe16b, #0e8f3a);
+  color: #fff;
+  cursor: pointer;
+}
+
+.choiceSecondary {
+  background: linear-gradient(180deg, #2f7dff, #103aa8);
+}
+
+.bottom {
+  display: grid;
+  gap: 12px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+}
+
+.ctrlBtn {
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-weight: 900;
+  background: var(--pill);
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.tooltip {
+  margin-top: 12px;
+  padding: 12px 16px;
+  background: rgba(47, 125, 255, 0.15);
+  border-left: 4px solid #2f7dff;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  opacity: 0.95;
+}
+
+@media (max-width: 520px) {
+  .pile {
+    min-width: 140px;
+  }
+  .controls {
+    justify-content: flex-start;
+  }
+}
+
