@@ -43,8 +43,9 @@ Replace `YOUR_USERNAME` with your GitHub username.
 ### 3. Enable GitHub Pages
 
 - In the repo, go to **Settings → Pages**.
-- Under **Build and deployment**, set **Source** to **GitHub Actions**.
-- Save. The workflow will run on every push to `main` and deploy the site.
+- Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+- Choose branch **gh-pages** and folder **/ (root)**. Save.
+- The workflow runs on every push to `main`, builds the site, and pushes it to the `gh-pages` branch; GitHub Pages serves from that branch.
 
 Your game will be live at:
 
